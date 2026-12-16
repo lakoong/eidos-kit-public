@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "kit_version": "3.6.0",
+  "files": {
+    ".agents/eidos/README.md": "57652d8fe65b5d905cd9974f5e074107199180fe77719d041c895cd3a183a7ea",
+    ".agents/eidos/archive/README.md": "33c8946b6189f14395d3aa700bdf5b7b8dd1d71092cc37e6dd29216055cbcdb2",
+    ".agents/eidos/work/_template.md": "3f96336197761d4536131d5c2adcb59def037474a9a17687a559f3f6b66b724b",
+    ".agents/tools/eidos.py": "45e9e6f474b73a66b5310cba0c99548bf50850f0c25a5758851868813f89a5a0",
+    ".agents/workflows/eidos-v3.md": "f7381f618c4109bf254246c33db582a7c075dc16a2cb81a368cd7871f6cdc190"
+  }
+}
